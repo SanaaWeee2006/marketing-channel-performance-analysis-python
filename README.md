@@ -136,3 +136,102 @@ March and May months.
 
 ![Monthly Ad Spend by Campaign ](Figures/5_monthly_spend_trend.png)
 ![Monthly CPA Trend by Campaign](Figures/6_monthly_cpa_trend.png)
+
+## Campaign Rank
+
+| Campaign | CPA rank | CPP rank | ROAS rank | CTR rank | CPC rank |
+| --- | --- | --- | --- | --- | --- |
+| brand_search | 1 | 1 | 1 | 1 | 3 |
+| retargeting | 3 | 2 | 2 | 3 | 2 |
+| generic_search | 5 | 3 | 3 | 2 | 4 |
+| finance_blogs | 4 | 4 | 4 | 5 | 5 |
+| prospecting_video | 2 | 5 | 5 | 4 | 1 |
+| display_network | 6 | 6 | 6 | 6 | 6 |
+
+![CPA and CPP Performance](Figures/2_cpa_vs_cpp.png)
+
+- 90-Day ROAS can be used as primary metric, supported by CPP and Signup-to-paying 
+conversion.  
+- ROAS compares revenue with spend, CPP figures out how efficiently each campaign attracts 
+users to subscribe. CTR and CPC summarizes ad engagement.  
+- The cheapest campaign is brand search for both CPA and CPP.  
+- prospecting video is second by CPA but fifth by CPP, while retargeting moves from third by 
+CPA to second by CPP.
+- Reducing CPA would may prioritize cheap signups, attract more free users but can not guarantee 
+better subscriber quality. 
+- The goal should not be only to acquire the cheapest signups, but to acquire valuable subscribers 
+who convert to paid plans, stay longer, and generate sustainable revenue. Therefore, CPA should 
+be evaluated alongside CPP, ROAS, paid conversion and customer lifetime value (Lifetime 
+value could not be obtained from the current dataset). 
+
+## Budget Allocation
+
+We assume that the recommended budget for H2 2025 (July–December) is $124,886.22, equal to the 
+marketing spend from H1 2025 (January–June). \\
+The main objective is to use the existing budget more effectively by giving a larger share to campaigns that have shown better returns, while keeping some budget available for testing and improvement. This approach aims to improve marketing efficiency without increasing the overall spend. \\
+The allocation follows this formula: 
+`Campaign Allocation = 5% + 70% × (Campaign ROAS / Total Campaign ROAS)` 
+  - 5% equal allocation per campaign: Each of the six campaigns receives a minimum 5% share. This provides a small budget for testing and allows campaigns to improve, even if their past 
+performance was weaker. 
+  - 70% performance-based allocation: The remaining 70% is distributed based on historical 
+ROAS. Campaigns with higher ROAS receive a larger share of this budget.
+
+![Campaign Budget Allocation](Figures/9_budget_allocation.png)
+
+| Campaign | H1 actual | H2 allocation | H2 budget | ROAS |
+| --- | --- | --- | --- | --- |
+| brand_search | 8.17% | 35.22% | $43,983.20 | 1.91x |
+| retargeting | 10.40% | 26.22% | $32,742.04 | 1.34x |
+| generic_search | 28.78% | 12.46% | $15,560.80 | 0.47x |
+| finance_blogs | 12.33% | 11.49% | $14,354.93 | 0.41x |
+| prospecting_video | 27.16% | 9.09% | $11,352.46 | 0.26x |
+| display_network | 13.18% | 5.52% | $6,892.80 | 0.03x |
+
+Channel split:
+
+| Channel | H1 Share | H2 allocation | H2 budget |
+| --- | --- | --- | --- |
+| affiliate | 12.32% | 11.49% | $14,354.93 |
+| display | 13.17% | 5.51% | $6,892.79 |
+| paid_search | 36.94% | 47.67% | $59,543.99 |
+| paid_social |37.55% | 35.30% | $44,094.49 |
+
+- Brand Search: Its budget share increases from 8.17% to 35.22% as it has good ROAS. But 
+release funds gradually and test its incrementality because brand demand is finite.
+- Retargeting: Its allocation increases from 10.40% to 26.22%. It has shown good ROAS, but is 
+limited by audience size and frequency. Monitor the weaker performance in June. 
+- Generic Search: Its share decreases from 28.78% to 12.46%. Since this campaign used a large 
+portion of the H1 budget, the focus should be on improving efficiency through better keyword 
+selection, bidding, and landing pages. 
+- Finance Blogs: Its allocation changes slightly from 12.33% to 11.49%. Before increasing 
+investment, better rates should be negotiated where possible. 
+- Prospecting Video: Its allocation decreases from 27.16% to 9.09%. Reduce broad spending 
+and test audience groups for conversions and ROAS. 
+- Display Network: Its allocation decreases from 13.18% to 5.52%. The existing campaign will 
+remain paused. This allocation is only a reserve for a redesigned test and should be used only 
+when there is a clear test plan and a measurable success target.
+
+The largest share goes to paid search (47.68%), followed by paid social (35.31%). Affiliate receives 11.49%, while display receives the remaining 5.52%. \
+The allocated budget should be treated as a spending plan rather than a target that must be fully used. \
+The H2 budget plan focuses on improving the use of the existing marketing budget rather than 
+increasing total spending. It gives more importance to campaigns with stronger historical ROAS while keeping a small share for testing and improvement. 
+
+## Recommendations 
+
+- Not all signups can be directly attributed to advertising. Brand Search may capture users who 
+already know the brand and would have signed up without seeing an ad. Therefore, reported 
+signups and ROAS may not show the actual impact of each campaign. Before committing to 
+the full budget increase, holdout tests should be conducted to measure how many additional 
+signups are actually generated by advertising. 
+- Historical average ROAS will not necessarily hold at higher spend. Increase budgets in stages; 
+inspect marginal CPA, CPP, and ROAS. 
+- Retargeting needs an eligible audience, potentially supplied by prospecting. Preserve controlled 
+acquisition tests and monitor audience size and their frequency. 
+- 90-day revenue does not emphasise lifetime value. Confirm all cohorts have complete 
+observation windows, and compare mature cohorts before acting on recent performance. 
+- ROAS excludes product, servicing, incentive, and other costs. Add contribution margins and a 
+business-specific hurdle before calling a campaign profitable. 
+- H1 market conditions may differ in H2. Review allocations monthly and keep exploration funds 
+available. 
+- Display has only eight paying users, its results are noisy. Any restart should be a capped 
+experiment with predefined stop rules.
