@@ -85,7 +85,8 @@ analyse how the budget should be spent in the second half.
 Paid campaigns generated **14,266 signups**, **1,698 paying subscribers**, and **$69,443.91 in 90-day revenue** on $124,886.22 spend: approximately **0.56x aggregate ROAS**. 
 Only brand search and retargeting have 90-day revenue above their ad spend.
 
-[campaign_performance table](Tables/campaign_full_metrics.csv), [ad metrics](Tables/campaign_ad_metrics.csv).
+[Campaign Performance Table](Tables/2_campaign_spend_&_signups_combined.csv) \
+[Ad Metrics](Tables/1_campaign_ad_metrics.csv)
 
 ## Paid channel performance
 
@@ -95,6 +96,8 @@ Only brand search and retargeting have 90-day revenue above their ad spend.
 | paid_social | $46,902.95 | 8,949 | 631 | $5.24 | $74.33 | 0.56x | 7.05% |
 | affiliate | $15,392.44 | 864 | 162 | $17.82 | $95.02 | 0.41x | 18.75% |
 | display | $16,454.66 | 268 | 8 | $61.40 | $2,056.83 | 0.03x | 2.99% |
+
+[Paid Channel Comparision](Tables/4_paid_channel_metrics.csv)
 
 paid_search leads at the channel level conversion rate, but its aggregate ROAS remains below 
 1 because generic search consumes much more budget than brand search. paid_social has 
@@ -110,6 +113,8 @@ such differences.
 | paid | 14,266 | 1,698 | 11.90% | $4.87 |
 | organic | 3,511 | 345 | 9.83% | $4.12 |
 
+[Paid vs. Channel](Tables/5_channel_type_comparison.csv)
+
 - Referral has least signups but converts 1.68 times the paid rate and generates the highest revenue per signup. 
 - Referrals do outperform overall paid traffic, but the paid_search campaign converts better than 
 referrals (21.43%), 1.07 times better.  
@@ -117,6 +122,9 @@ referrals (21.43%), 1.07 times better.
 have a better CPA or ROAS.
 
 ## Monthly Performance 
+
+![Monthly Ad Spend by Campaign ](Figures/5_monthly_spend_trend.png)
+![Monthly CPA Trend by Campaign](Figures/6_monthly_cpa_trend.png)
 
 - Brand search: Monthly CPA ranges from $4.36 to $5.00; monthly ROAS ranges from 1.74x to 
 2.02x. It remains above 1x in every month.
@@ -134,8 +142,7 @@ reflects a partial month. The data show cessation, but do not establish why it s
 and May have no paying subscribers, so CPP is undefined. Conversion rate and ROAS are 0 in 
 March and May months.
 
-![Monthly Ad Spend by Campaign ](Figures/5_monthly_spend_trend.png)
-![Monthly CPA Trend by Campaign](Figures/6_monthly_cpa_trend.png)
+[Monthly Trends](Tables/8_monthly_trends.csv)
 
 ## Campaign Rank
 
