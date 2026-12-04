@@ -52,5 +52,85 @@ analyse how the budget should be spent in the second half.
 -  653 users have annual plans, 1602 users have monthly plans.
 -  22.3% people convert on the same day of signup, 87.7% people convert within 7 days, the average days taken to convert is 3.3 days (~3 days).
    
-
+## Metrics 
+| Metric | Formula |
+| --- | --- |
+| CTR | clicks / impressions |
+| CPC | spend / clicks |
+| CPA (cost per signup) | spend / signups |
+| CPP (cost per paying subscriber) | spend / paying subscribers |
+| Signup-to-paying conversion | paying subscribers / signups |
+| 90-day ROAS | first-90-day revenue / spend |
  
+## Campaign performance
+
+| Campaign | Spend | Signups | Paying | CPA | CPP | ROAS | Conversion |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| brand_search | $10,196.99 | 2,177 | 465 | $4.68 | $21.93 | 1.91x | 21.36% |
+| retargeting | $12,987.22 | 2,465 | 418 | $5.27 | $31.07 | 1.34x | 16.96% |
+| generic_search | $35,939.18 | 2,008 | 432 | $17.90 | $83.19 | 0.47x | 21.51% |
+| finance_blogs | $15,392.44 | 864 | 162 | $17.82 | $95.02 | 0.41x | 18.75% |
+| prospecting_video | $33,915.73 | 6,484 | 213 | $5.23 | $159.23 | 0.26x | 3.29% |
+| display_network | $16,454.66 | 268 | 8 | $61.40 | $2,056.83 | 0.03x | 2.99% |
+
+| Campaign | Impressions | Clicks | CTR | CPC |
+| --- | --- | --- | --- | --- |
+| brand_search | 267,763 | 12,089 | 4.51% | $0.84 |
+| retargeting | 1,084,880 | 17,245 | 1.59% | $0.75 |
+| generic_search | 898,188 | 22,153 | 2.47% | $1.62 |
+| finance_blogs | 706,611 | 7,752 | 1.10% | $1.99 |
+| prospecting_video | 5,662,300 | 68,085 | 1.20% | $0.50 |
+| display_network | 6,605,031 | 7,844 | 0.12% | $2.10 |
+
+Paid campaigns generated **14,266 signups**, **1,698 paying subscribers**, and **$69,443.91 in 90-day revenue** on $124,886.22 spend: approximately **0.56x aggregate ROAS**. 
+Only brand search and retargeting have 90-day revenue above their ad spend.
+
+## Paid channel performance
+
+| Channel | Spend | Signups | Paying | CPA | CPP | ROAS | Conversion |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| paid_search | $46,136.17 | 4,185 | 897 | $11.02 | $51.43 | 0.79x | 21.43% |
+| paid_social | $46,902.95 | 8,949 | 631 | $5.24 | $74.33 | 0.56x | 7.05% |
+| affiliate | $15,392.44 | 864 | 162 | $17.82 | $95.02 | 0.41x | 18.75% |
+| display | $16,454.66 | 268 | 8 | $61.40 | $2,056.83 | 0.03x | 2.99% |
+
+paid_search leads at the channel level conversion rate, but its aggregate ROAS remains below 
+1 because generic search consumes much more budget than brand search. paid_social has 
+highest spent conversion rate is second worst. It has strong converting retargeting with low
+converting prospecting video. Optimize allocation within channels at campaign level to avoid 
+such differences.
+
+## Paid versus unpaid signups
+
+| Source | Signups | Paying | Conversion | 90-day revenue/user |
+| --- | --- | --- | --- | --- |
+| referral | 1,063 | 212 | 19.94% | $8.91 |
+| paid | 14,266 | 1,698 | 11.90% | $4.87 |
+| organic | 3,511 | 345 | 9.83% | $4.12 |
+
+- Referral has least signups but converts 1.68 times the paid rate and generates the highest revenue per signup. 
+- Referrals do outperform overall paid traffic, but the paid_search campaign converts better than 
+referrals (21.43%), 1.07 times better.  
+- Since the amount spent on referrals is not provided, it cannot be established whether referrals 
+have a better CPA or ROAS.
+
+## Monthly Performance 
+
+- Brand search: Monthly CPA ranges from $4.36 to $5.00; monthly ROAS ranges from 1.74x to 
+2.02x. It remains above 1x in every month.
+- Retargeting: Monthly ROAS remains above 1x, but falls from 1.41x in January to 1.20x in 
+June. June CPA rises to $5.69 from $4.97 in May. Before increasing spend in next half, monitor 
+the campaign.
+- Generic search: CPA rises from $17.50 in January to $18.88 in June, with a $19.83 peak in 
+May. ROAS is below 1x every month. ROAS is lowest in May (0.36x).
+- Prospecting video: CPA improves from $5.44 to $4.99, while CPP improves from $226.51 to 
+$148.14. June ROAS is still only 0.29x, so cheaper signups alone do not justify scaling.
+- Finance blogs: Monthly ROAS ranges from 0.35x to 0.50x, below ad-spend recovery 
+throughout the period. CPA ranges from $6.14 to $19.4.
+- Display: The last recorded ad date is May 14, 2025; there are no June ad records. Its May spend 
+reflects a partial month. The data show cessation, but do not establish why it stopped. March 
+and May have no paying subscribers, so CPP is undefined. Conversion rate and ROAS are 0 in 
+March and May months.
+
+![Monthly Ad Spend by Campaign ](Outputs/Figures/5_monthly_spend_trend.png)
+![Monthly CPA Trend by Campaign](Outputs/Figures/6_monthly_cpa_trend.png)
