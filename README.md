@@ -85,6 +85,8 @@ analyse how the budget should be spent in the second half.
 Paid campaigns generated **14,266 signups**, **1,698 paying subscribers**, and **$69,443.91 in 90-day revenue** on $124,886.22 spend: approximately **0.56x aggregate ROAS**. 
 Only brand search and retargeting have 90-day revenue above their ad spend.
 
+[campaign_performance table](Tables/campaign_full_metrics.csv), [ad metrics](outputs/tables/campaign_ad_metrics.csv).
+
 ## Paid channel performance
 
 | Channel | Spend | Signups | Paying | CPA | CPP | ROAS | Conversion |
