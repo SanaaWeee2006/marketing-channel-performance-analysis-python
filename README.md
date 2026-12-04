@@ -11,18 +11,20 @@ analyse how the budget should be spent in the second half.
 - ad_spend.csv:
   - 1,046 records.
   - Grain:  row represents daily results for each paid campaign for 6 months, January to June 2025.
-  - After cleaning:       
-          | Rows | Columns |
-          | --- | --- |
-          | 1,039 | 7 |
+  - After cleaning:
+     
+     | Rows | Columns |
+     | --- | --- |
+     | 1,039 | 7 |
 
 - signups.csv:
   - 18,840 users.
   - One row per new user who signed up between Jan-June 2025.
   - After Cleaning:
-          | Rows | Columns |
-          | --- | --- |
-          | 18,840 | 9 |
+
+     | Rows | Columns |
+     | --- | --- |
+     | 18,840 | 9 |
 
 - Date Range: 1 January, 2025 – 30 June, 2025
 
