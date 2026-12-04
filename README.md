@@ -102,10 +102,8 @@ Only brand search and retargeting have 90-day revenue above their ad spend.
 [Paid Channel Comparision](Tables/4_paid_channel_metrics.csv)
 
 paid_search leads at the channel level conversion rate, but its aggregate ROAS remains below 
-1 because generic search consumes much more budget than brand search. paid_social has 
-highest spent conversion rate is second worst. It has strong converting retargeting with low
-converting prospecting video. Optimize allocation within channels at campaign level to avoid 
-such differences.
+1 because generic search consumes much more budget than brand search.\
+paid_social has highest spent but a lower conversion rate. It has strong-converting retargeting with low-converting prospecting video. Optimize allocation within channels at campaign level to avoid such differences.
 
 ## Paid versus unpaid signups
 
