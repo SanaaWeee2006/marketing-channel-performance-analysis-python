@@ -174,9 +174,9 @@ value could not be obtained from the current dataset).
 ## Budget Allocation
 
 We assume that the recommended budget for H2 2025 (July–December) is $124,886.22, equal to the 
-marketing spend from H1 2025 (January–June). \\
-The main objective is to use the existing budget more effectively by giving a larger share to campaigns that have shown better returns, while keeping some budget available for testing and improvement. This approach aims to improve marketing efficiency without increasing the overall spend. \\
-The allocation follows this formula: 
+marketing spend from H1 2025 (January–June). \
+The main objective is to use the existing budget more effectively by giving a larger share to campaigns that have shown better returns, while keeping some budget available for testing and improvement. This approach aims to improve marketing efficiency without increasing the overall spend. \
+The allocation follows this formula: \
 `Campaign Allocation = 5% + 70% × (Campaign ROAS / Total Campaign ROAS)` 
   - 5% equal allocation per campaign: Each of the six campaigns receives a minimum 5% share. This provides a small budget for testing and allows campaigns to improve, even if their past 
 performance was weaker. 
