@@ -132,5 +132,5 @@ reflects a partial month. The data show cessation, but do not establish why it s
 and May have no paying subscribers, so CPP is undefined. Conversion rate and ROAS are 0 in 
 March and May months.
 
-![Monthly Ad Spend by Campaign ](Outputs/Figures/5_monthly_spend_trend.png)
-![Monthly CPA Trend by Campaign](Outputs/Figures/6_monthly_cpa_trend.png)
+![Monthly Ad Spend by Campaign ](Figures/5_monthly_spend_trend.png)
+![Monthly CPA Trend by Campaign](Figures/6_monthly_cpa_trend.png)
